@@ -1,0 +1,2 @@
+# ABK Attendance
+Arabic GPS attendance demo. Python 3.10+. Set ADMIN_PASSWORD (at least 12 characters), HOST=0.0.0.0, SECURE_COOKIE=1 for HTTPS hosting. Run python server.py. Login as admin. SQLite on free Render is ephemeral: use fictional test data only. Do not use for payroll or official records until durable storage, backups, security review and field testing are complete. GPS may be spoofed. No background tracking. Updates deploy from main.
